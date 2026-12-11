@@ -1,0 +1,5 @@
+rea-out/
+build/
+*.elf
+*.bin
+*.map
