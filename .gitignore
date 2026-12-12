@@ -2,4 +2,5 @@ rea-out/
 build/
 *.elf
 *.bin
+!firmware/*.bin
 *.map
